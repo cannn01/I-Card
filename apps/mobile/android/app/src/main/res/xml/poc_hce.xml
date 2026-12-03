@@ -1,0 +1,9 @@
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/poc_hce_service"
+    android:requireDeviceUnlock="true"
+    android:requireDeviceScreenOn="true">
+    <aid-group android:category="other" android:description="@string/poc_hce_service">
+        <aid-filter android:name="D2760000850101" />
+        <aid-filter android:name="F0494341524401" />
+    </aid-group>
+</host-apdu-service>

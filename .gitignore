@@ -1,0 +1,11 @@
+*.jks
+*.keystore
+*.p12
+**/key.*.properties
+**/key.properties
+.env
+.env.*
+**/.supabase/
+supabase/.temp/
+supabase/.branches/
+apps/mobile/lib/l10n/app_localizations*.dart

@@ -1,0 +1,10 @@
+flutter_native_splash:
+  color: "#2A2450"
+  image: assets/brand/icard-splash.png
+  android: true
+  ios: true
+  web: false
+  android_12:
+    color: "#2A2450"
+    image: assets/brand/icard-splash.png
+    icon_background_color: "#2A2450"

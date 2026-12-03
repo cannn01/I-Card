@@ -1,0 +1,7 @@
+{
+  "@@locale": "en",
+  "hello": "Hello I-card",
+  "intro": "Your digital business card.",
+  "environment": "Test environment",
+  "production": "Production environment"
+}

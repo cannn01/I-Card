@@ -1,0 +1,4 @@
+project_id = "icard"
+
+[functions.health]
+verify_jwt = false

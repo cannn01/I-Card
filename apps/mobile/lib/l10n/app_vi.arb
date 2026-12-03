@@ -1,0 +1,7 @@
+{
+  "@@locale": "vi",
+  "hello": "Hello I-card",
+  "intro": "Danh thiếp điện tử của bạn.",
+  "environment": "Môi trường thử nghiệm",
+  "production": "Môi trường chính thức"
+}
